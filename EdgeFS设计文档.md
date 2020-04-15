@@ -26,7 +26,7 @@ usableMemory ： index文件映射到内存中的大小，等于index文件的�
 
 ## index 文件格式
 
-![1](/Users/wanghao/worker/mycode/EdgeCompute/EdgeFS/doc/1.png)
+![1](./1.png)
 
 EdgeFSHead : 固定42字节，存储文件系统头部的信息
 
@@ -38,7 +38,7 @@ MetaPool : 每个chunk块的元数据信息
 
 ## 元数据区
 
-![2](/Users/wanghao/worker/mycode/EdgeCompute/EdgeFS/doc/2.png)
+![2](./2.png)
 
 当Res1，Res2，Res3的hash key都相同时，则metapool中则出现了上图的结构，采用开链法来解决hash冲突问题。
 
